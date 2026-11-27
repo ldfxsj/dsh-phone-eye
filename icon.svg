@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Phone eye">
+  <rect width="64" height="64" rx="14" fill="#1f6feb"/>
+  <rect x="17" y="7" width="30" height="50" rx="7" fill="none" stroke="#ffffff" stroke-width="3.4"/>
+  <circle cx="32" cy="32" r="9.2" fill="none" stroke="#ffffff" stroke-width="3.2"/>
+  <circle cx="32" cy="32" r="3.4" fill="#ffffff"/>
+  <rect x="27" y="11.5" width="10" height="1.8" rx="0.9" fill="#ffffff" opacity="0.75"/>
+</svg>

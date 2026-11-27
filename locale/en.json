@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Phone eye",
+    "description": "Use a USB-connected Android phone camera as an eye: one still per call, captured as a memory stream so nothing lands in the phone gallery, deleted locally right after reading unless keep is set.",
+    "detail": "Give the agent a camera it can point at the physical world. Connect the phone over USB with USB debugging authorized, then call `phone_shot`: the frame arrives as an image, with device, time, capture mode and size on the side. Nothing is written to the phone's storage, and the local temp copy is deleted after reading unless `keep: true`."
+  }
+}

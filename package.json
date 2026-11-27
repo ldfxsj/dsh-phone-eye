@@ -1,0 +1,51 @@
+{
+  "name": "dsh-phone-eye",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "把安卓手机摄像头当 DSH 的眼睛：插一根数据线，agent 就能抓一帧现实画面，手机相册里不留任何东西。",
+  "license": "MIT",
+  "author": "liushijie",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ldfxsj/dsh-phone-eye.git"
+  },
+  "homepage": "https://github.com/ldfxsj/dsh-phone-eye#readme",
+  "bugs": {
+    "url": "https://github.com/ldfxsj/dsh-phone-eye/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "android",
+    "adb",
+    "camera"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/capture.test.mjs test/encoding.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

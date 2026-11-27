@@ -1,0 +1,4 @@
+- insert:
+    - id: phone-eye
+      name: dsh-phone-eye
+      config: {}
